@@ -3885,5 +3885,28 @@
     "enquete_politique": "Oui",
     "enquete_crime": "Non",
     "URL": "https://rsf.org/fr/mexique-ricardo-zuniga-rosas-huiti%C3%A8me-journaliste-assassin%C3%A9-cette-ann%C3%A9e-avait-publiquement-d%C3%A9nonc%C3%A9"
+  },
+  {
+    "date": "2026-11-14",
+    "lieu": "Acapulco",
+    "journaliste": "Eduardo Flores Salado",
+    "description_ES": "Journalist Eduardo Flores Salado, 42, was found dead on the night of 14 November 2026 in Acapulco, in the southern Mexican state of Guerrero. A contributor to the media outlet Enfoque Informativo and founder of the LGBT+ journalists’ collective Prensa Rosa, he covered local news.",
+    "Province": "Guerrero",
+    "lat": 16.86786797841285,
+    "lng": -99.86334417697044,
+    "Geojson": "Guerrero",
+    "sexe": "Homme",
+    "Crime_organise": "Non",
+    "Torture": "Non",
+    "Sous_protection": "Non",
+    "Province_FR": "Guerrero",
+    "Province_EN": "Guerrero",
+    "description_FR": "Le journaliste Eduardo Flores Salado, âgé de 42 ans, a été retrouvé mort dans la nuit du 14 novembre 2026 à Acapulco, dans l’État de Guerrero, au sud du Mexique. Collaborateur du média Enfoque Informativo et fondateur du collectif de journalistes LGBT+ Prensa Rosa, il couvrait des sujets locaux.",
+    "description_EN": "El periodista Eduardo Flores Salado, de 42 años, fue hallado muerto la noche del 14 de noviembre de 2026 en Acapulco, en el estado de Guerrero, al sur de México. Colaborador del medio Enfoque Informativo y fundador del colectivo de periodistas LGBT+ Prensa Rosa, cubría temas de actualidad local.",
+    "journaliste_local": "Oui",
+    "crime_elucide": "Non",
+    "enquete_politique": "Non",
+    "enquete_crime": "Non",
+    "URL": "https://rsf.org/fr/mexique-eduardo-flores-salado-retrouv%C3%A9-mort-%C3%A0-acapulco-dixi%C3%A8me-journaliste-tu%C3%A9-dans-le-pays-en-2026"
   }
 ]
